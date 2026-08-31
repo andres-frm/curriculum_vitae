@@ -87,7 +87,7 @@ Sou um ecólogo interessado em entender como as interações entre espécies e a
 
 # Habilidades técnicas
 -   Desenho experimental e coleta de dados.
--   Análise de dados: estatística frequentista e bayesiana (lm, glm, glmm, modelos hierárquicos), processos gaussianos, séries temporais, modelos de equações estruturais, análise de redes, lógica difusa, e estudos de simulação.
+-   Análise de dados: estatística frequentista e bayesiana (lm, glm, glmm, modelos hierárquicos), processos gaussianos, modelos espacio estado, séries temporais, modelos de equações estruturais, análise de redes, lógica difusa, e estudos de simulação.
 -   Linguagens de programação: R (avançado), Python (básico) e Stan (intermediário).
 -   Ferramentas para análise espacial: Google Earth Engine (básico) e ArcGIS (básico).
 -   Outras ferramentas: Git, RMarkdown e Quarto.
@@ -119,13 +119,13 @@ Sou um ecólogo interessado em entender como as interações entre espécies e a
 
 ## Aceitos
 
--   Elizabeth J. Howard, **Andrés F. Ramírez-Mejía**, Michael Castaño, Mary De Aquino, Henry S. Pollock, Jefferson Vizentin-Bugoni, and Corey E. Tarwater. Testing long standing assumptions about army ant swarms: how profitability and dominance alter space use in birds. *Journal: Behavioral Ecology* .**Role: coauthor, data analysis**
-
-## Em revisão
-
 -   **Ramírez-Mejía A. F.**, Mary De Aquino, Michael Castaño Díaz, Juliana Hinz Wolter, Henry S. Pollock, J. Patrick Kelley, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Biotic and abiotic factors directly and indirectly impact the structure of non-trophic networks across a rainfall gradient. *Journal: Ecology*. **Role: first author**
 
 -  Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey ; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences*. **Role: coauthor, data analysis**
+
+-   Elizabeth J. Howard, **Andrés F. Ramírez-Mejía**, Michael Castaño, Mary De Aquino, Henry S. Pollock, Jefferson Vizentin-Bugoni, and Corey E. Tarwater. Testing long standing assumptions about army ant swarms: how profitability and dominance alter space use in birds. *Journal: Behavioral Ecology* .**Role: coauthor, data analysis**
+
+## Em revisão
 
 -   **Andrés F. Ramírez-Mejía**, Corey E. Tarwater, J. Patrick Kelley, Jinelle H. Sperry, Jeffrey T. Foster, Donald R. Drake, and Jeferson Vizentin-Bugoni. Temporal dynamics of seed-dispersal networks: Disentangling the role of direct biotic and abiotic factors and bottom-up processes. *Journal: Ecology*. **Role: first author**
 
