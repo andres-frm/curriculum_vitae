@@ -177,7 +177,7 @@ I am an ecologist with a deep curiosity for understanding how species interactio
 
 # Research grants
 
-```{r results='asis'}
+```{r results='asis', eval=FALSE}
 
 tribble(
   ~year, ~proyect, ~funding, ~grant,
@@ -210,6 +210,7 @@ tribble(
 ```{r docente, results='asis'}
 tribble(
   ~curse, ~institution, ~level, ~year,
+  'Programming in R language', 'Universidad Federal de Pelotas', 'graduate', 2024,
   "Data Clinic", "National University of Tucumán", "graduate",  2021, 
   "Introduction to R programming", "National University of Tucumán", "undergraduate", 2019
 ) |> 

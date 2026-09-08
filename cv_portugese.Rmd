@@ -82,11 +82,10 @@ Sou um ecólogo interessado em entender como as interações entre espécies e a
 -   Serviços ecossistêmicos
 -   Ecologia de comunidades
 -   Diversidade funcional
--   Programação em R
--   Estatística bayesiana
 
 # Habilidades técnicas
 -   Desenho experimental e coleta de dados.
+-   *Causal inference*.
 -   Análise de dados: estatística frequentista e bayesiana (lm, glm, glmm, modelos hierárquicos), processos gaussianos, modelos espacio estado, séries temporais, modelos de equações estruturais, análise de redes, lógica difusa, e estudos de simulação.
 -   Linguagens de programação: R (avançado), Python (básico) e Stan (intermediário).
 -   Ferramentas para análise espacial: Google Earth Engine (básico) e ArcGIS (básico).
@@ -158,14 +157,6 @@ Sou um ecólogo interessado em entender como as interações entre espécies e a
 
 **BSc**. 2008 - 2014. Actividad, uso de hábitat y riqueza de mamíferos en un bosque nativo y uno reforestado con eucalipto en los Andes colombianos. Director: [Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=en), PhD; Universidad Militar Nueva Granada, Cundinamarca, Colombia.
 
-## Apresentações orais
-
-**2021**. *La polinización del arándano en el NOA ¿son importantes las especies silvestres?*. XXIX Reunión argentina de ecología. Tucumán, Argentina.
-
-**2014**. *Activity and habitat use of soil forage mammals in an Andean forest and a Eucalyptus reforestation*. II Simposio colombiano de pequeños carnívoros. IV Congreso colombiano de zoología. Cartagena, Colombia.
-
-**2014**. *Species richness, use and traditional knowledge of mammals in the National Natural Park Los Nevados*. III Simposio regional de biología. Armenia, Colombia.
-
 -----------------------------
 
 # Bolsas
@@ -208,6 +199,7 @@ tribble(
 ```{r docente, results='asis'}
 tribble(
   ~curse, ~institution, ~level, ~year,
+  "Programação na linguagem R", 'Universidade Federal de Pelotas', 'MSc', 2024,
   "Clínica de dados", "Universidad Nacional de Tucumán", "PhD",  2021, 
   "Introdução à programação em R", "Universidad Nacional de Tucumán", "graduação", 2019
 ) |> 

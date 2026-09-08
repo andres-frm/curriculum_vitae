@@ -82,13 +82,12 @@ Soy un ecólogo interesado en entender cómo las interacciones entre especies y 
 -   Servicios ecosistémicos
 -   Ecología de comunidades
 -   Diversidad funcional
--   Programación en R
--   Estadística bayesiana
 
 # Habilidades técnicas
 -   Diseño experimental y colecta de datos.
--   Análisis de datos: estadística frecuentista y bayesiana (lm, glm glmm, modelos jerárquicos), procesos gaussianos, modelos espacio-estado, series temporales, modelos de ecuaciones estructurales, análisis de redes, lógica difusa, y estudios de simulación.
--   Lenguajes de programación: R (avanzado), Python (básico) y Stan (intermedio).
+-   Inferencia causal.
+-   Análisis de datos: estadística frecuentista y bayesiana (lm, glm glmm, modelos jerárquicos), procesos gaussianos, modelos espacio-estado, series temporales, modelos de ecuaciones estructurales, análisis de redes, y estudios de simulación.
+-   Lenguajes de programación: R (avanzado), Python (intermedio) y Stan (intermedio).
 -   Herramientas para análisis espaciales: Google Earth Engine (básico) y ArcGis (básico).
 -   Otras herramientas: Git, RMarkdown y Quarto.
 
@@ -131,7 +130,7 @@ Soy un ecólogo interesado en entender cómo las interacciones entre especies y 
 
 -   Mary De Aquino1, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz1, Jeferson Vizentin-Bugoni  & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. **Journal of Animal Ecology**. **Role: review**
 
--   Mauro Galetti,... **Ramírez-Mejía A. F.**... Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Role: coauthor, data analysis**
+-   Mauro Galetti, **Ramírez-Mejía A. F.**, et al. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Role: coauthor, data analysis**
 
 ## Artículos en preparación
 
@@ -156,16 +155,6 @@ Soy un ecólogo interesado en entender cómo las interacciones entre especies y 
 **MSc**. 2015 - 2017. Diversidad funcional, taxonómica y dispersión de semillas por murciélagos filostómidos en un paisaje antropizado: un análisis multiescala. Director: [Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=en), PhD; Universidad de los Llanos, Colombia. Co-director: [J. Nicolás Urbina-Cardona](https://scholar.google.com/citations?user=uMBjaFgAAAAJ&hl=en), PhD; Pontificia Universidad Javeriana, Colombia.
 
 **BSc**. 2008 - 2014. Actividad, uso de hábitat y riqueza de mamíferos en un bosque nativo y uno reforestado con eucalipto en los Andes colombianos. Director: [Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=en), PhD; Universidad Militar Nueva Granada, Cundinamarca, Colombia.
-
-## Presentaciones orales
-
-**2021**. *La polinización del arándano en el NOA ¿son importantes las especies silvestres?*. XXIX Reunión argentina de ecología. Tucumán, Argentina.
-
-**2014**. *Activity and habitat use of soil forage mammals in an Andean forest and a Eucalyptus reforestation*. II Simposio colombiano de pequeños carnívoros. IV Congreso colombiano de zoología. Cartagena, Colombia.
-
-**2014**. *Species richness, use and traditional knowledge of mammals in the National Natural Park Los Nevados*. III Simposio regional de biología. Armenia, Colombia.
-
------------------------------
 
 # Becas
 
@@ -207,6 +196,7 @@ tribble(
 ```{r docente, results='asis'}
 tribble(
   ~curse, ~institution, ~level, ~year,
+  "Programación en el lenguaje R", "Universidad Federal de Pelotas", "MSc",  2024, 
   "Clínica de datos", "Universidad Nacional de Tucumán", "PhD",  2021, 
   "Introducción a la programación en R", "Universidad Nacional de Tucumán", "grado", 2019
 ) |> 
@@ -243,9 +233,7 @@ tribble(
 ```
 
 
-# Pasantías
-
-```{r pasantia, results='asis'}
+```{r pasantia, results='asis', eval=FALSE}
 
 tribble(
   ~pasantia, ~institucion, ~lugar, ~year, ~duracion,
