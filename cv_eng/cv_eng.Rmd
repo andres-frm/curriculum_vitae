@@ -96,6 +96,7 @@ I am an ecologist with a deep curiosity for understanding how species interactio
 
 ## Published articles
 
+- **Ramírez-Mejía, Andrés F.**, Mary De Aquino, Michael Castaño-Díaz, Juliana Hinz Wolter, Henry S. Pollock, J. Patrick Kelley, Jeferson Vizentin-Bugoni, and Corey E. Tarwater. **2026**. Biotic and Abiotic Factors Directly and Indirectly Shape Mixed-Species Group Structure across a Rainfall Gradient. Ecology 107(10): e70578. <https://doi.org/10.1002/ecy.70578>.
 -  Elizabeth J Howard, **Andrés F. Ramírez-Mejía**, Michael Castaño, Mary De Aquino, Henry S Pollock, Jeferson Vizentin-Bugoni, Corey E Tarwater, Dominance and food availability alter avian space use at army ant swarms, Behavioral Ecology, **2026**;, arag111, <https://doi.org/10.1093/beheco/arag111>
 -   Harold Pulido-Guarín, Ana Carolina Monmany-Garzia, Alejandra Carla Scannapieco, **Ramírez-Mejía A. F.**, Martín Geria, Alberto Galindo-Cardona. **(2026)**. Three methods for measuring the Earth’s magnetic field intensity in Apis mellifera (Hymenoptera: Apidae) drone congregation areas, Environmental Entomology, Volume 55, Issue 3, June 2026, nvag056, <https://doi.org/10.1093/ee/nvag056>
 -   **Ramírez-Mejía, A. F.**, Sánchez, F., Urbina-Cardona, J. N., & Ladino, N. **(2026)**. Functional divergence drives the prevalence of low-abundance species in bat assemblages. Functional Ecology, 40(6), 1587-1602. <https://doi.org/10.1111/1365-2435.70333>
@@ -118,8 +119,6 @@ I am an ecologist with a deep curiosity for understanding how species interactio
 
 ## Accepted
 
--   **Ramírez-Mejía A. F.**, Mary De Aquino, Michael Castaño Díaz, Juliana Hinz Wolter, Henry S. Pollock, J. Patrick Kelley, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Biotic and abiotic factors directly and indirectly impact the structure of non-trophic networks across a rainfall gradient. *Journal: Ecology*. **Role: first author**
-
 -  Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey ; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences*. **Role: coauthor, data analysis**
 
 -   Mauro Galetti, **Ramírez-Mejía A. F.**, et al. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Role: coauthor, data analysis**
@@ -139,6 +138,8 @@ I am an ecologist with a deep curiosity for understanding how species interactio
 -  **Andrés F. Ramírez-Mejía**, Corey E. Tarwater, J. Patrick Kelley, Jinelle H. Sperry, Jeffrey T. Foster, Donald R. Drake, and Jeferson Vizentin-Bugoni. Functional divergence structures species roles and pairwise interactions in Hawaiian seed-dispersal networks. Role: **first author**
 
 ## Code and online datasets
+
+- **Ramírez-Mejía, A. F.**, De Aquino, M., Castaño-Díaz, M., Wolter Hinz, J., Pollock, H. S., Kelley, P. J., Vizentin-Bugoni, J., & Tarwater, C. (2026). Biotic and abiotic factors directly and indirectly shape mixed-species group structure across a rainfall gradient [Dataset]. In Ecology. Zenodo. <https://doi.org/10.5281/zenodo.22727836>
 
 -   **Ramírez-Mejía, A.F.**; Blendinger, P.G.; Woodcock, B.A.; Schmucki, R.; Chacoff, N.P. (2024). Wild bee associations with blueberry crops in Argentina, 2020-2021. NERC EDS Environmental Information Data Centre. <https://doi.org/10.5285/7756e3fb-0305-48d7-958e-338c02fa33fd>
 
