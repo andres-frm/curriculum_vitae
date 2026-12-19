@@ -92,8 +92,9 @@ tribble(
 
 # Publications
 
-20 peer-reviewed articles (19 published and 1 in press), 11 of them as first author. Type of questions $\rightarrow$ $a =$ traits and species response to the environment; $b =$ drivers of species interactions; $c =$ interactions and ecological processes; $\circ =$ other collaborations.
+20 peer-reviewed articles, 11 of them as first author. Type of questions $\rightarrow$ $a =$ traits and species response to the environment; $b =$ drivers of species interactions; $c =$ interactions and ecological processes; $\circ =$ other collaborations.
 
+- $[b]$ Galetti, M., **Ramírez-Mejía, A. F.** et al. **2026**. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances** 12(51),  DOI:<https://doi.org/10.1126/sciadv.aej1957> **Role: data analysis**.
 
 - $[a]$ Jordan, K. C., **Ramírez-Mejía, A. F.**, Wilcox, R. C., Brawn, J. D., Alfonso, C., & Tarwater, C. E. **2026**. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. Proceedings of the Royal Society B: Biological Sciences, 293(2084). <https://doi.org/10.1098/rspb.2026.1508> **Role: data analysis**.
 

@@ -94,10 +94,10 @@ tribble(
 
 20 artigos revisados por pares (19 publicados e 1 no prelo), 11 deles como primeiro autor. Tipo de pergunta $\rightarrow$ $a =$ atributos e resposta das espécies ao ambiente; $b =$ fatores determinantes das interações entre espécies; $c =$ interações e processos ecológicos; $\circ =$ outras colaborações.
 
+- $[b]$ Galetti, M., **Ramírez-Mejía, A. F.** et al. **2026**. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances** 12(51),  DOI:<https://doi.org/10.1126/sciadv.aej1957>. **Papel: análise de dados**.
 
 - $[a]$ Jordan, K. C., **Ramírez-Mejía, A. F.**, Wilcox, R. C., Brawn, J. D., Alfonso, C., & Tarwater, C. E. **2026**. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. Proceedings of the Royal Society B: Biological Sciences, 293(2084). <https://doi.org/10.1098/rspb.2026.1508> **Papel: análise de dados**.
 
-- $[b]$ Mauro Galetti, **Ramírez-Mejía A. F.**, et al. (*no prelo*) Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Papel: análise de dados**.
 
 - $[b]$ **Ramírez-Mejía, Andrés F.**, Mary De Aquino, Michael Castaño-Díaz, Juliana Hinz Wolter, Henry S. Pollock, J. Patrick Kelley, Jeferson Vizentin-Bugoni, and Corey E. Tarwater. **2026**. Biotic and Abiotic Factors Directly and Indirectly Shape Mixed-Species Group Structure across a Rainfall Gradient. Ecology 107(10): e70578. <https://doi.org/10.1002/ecy.70578>.
 
